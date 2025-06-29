@@ -1,4 +1,4 @@
-Frontend:
+## Frontend:
 
 * React + Vite
 * TypeScript
@@ -8,7 +8,7 @@ Frontend:
 <img src="https://github.com/user-attachments/assets/0d37ba53-c48f-4e18-a768-57e1b5798ade" alt="typescript" width="200"/>
 <img src="https://github.com/user-attachments/assets/847452bd-fffe-421a-b3f0-38a9c484ed91" alt="react" width="200"/>
 
-Backend / Infra:
+## Backend / Infra:
 
 * Supabase (Auth + DB + Storage)
 * Vercel (Hosting)
@@ -21,7 +21,7 @@ Backend / Infra:
 <img src="https://github.com/user-attachments/assets/8d1b8cb0-58fe-46d8-ac79-12d79214718b" alt="githubactions" width="100"/>
 
 
-AI:
+## AI:
 
 * Gemini API (Analisis, mejora y generación de CV)
 
