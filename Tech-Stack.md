@@ -27,4 +27,4 @@ AI:
 
 <img src="https://github.com/user-attachments/assets/108f9e1c-3dfe-44f2-a578-dd4e9ba6a9b4" alt="gemini" width="200"/>
 
-➡️ [View the full Tech Stack](SmartCV-Wiki/TechStack)
+
