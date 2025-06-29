@@ -15,10 +15,10 @@
 * Amazon Web Services (S3 Storage)
 * GitHub Actions (CI/CD)
 
-<img src="https://github.com/user-attachments/assets/5f4ec6b7-4973-4a37-b7d4-f510a21cee6e" alt="supabase" width="100"/>
-<img src="https://github.com/user-attachments/assets/07768a2a-7726-454d-add9-ee5a491c348b" alt="vercel" width="100"/>
-<img src="https://github.com/user-attachments/assets/8d2d6e5c-be06-439f-bc53-9f6875f0d43b" alt="S3" width="100"/>
-<img src="https://github.com/user-attachments/assets/8d1b8cb0-58fe-46d8-ac79-12d79214718b" alt="githubactions" width="100"/>
+<img src="https://github.com/user-attachments/assets/5f4ec6b7-4973-4a37-b7d4-f510a21cee6e" alt="supabase" width="150"/>
+<img src="https://github.com/user-attachments/assets/07768a2a-7726-454d-add9-ee5a491c348b" alt="vercel" width="150"/>
+<img src="https://github.com/user-attachments/assets/8d2d6e5c-be06-439f-bc53-9f6875f0d43b" alt="S3" width="150"/>
+<img src="https://github.com/user-attachments/assets/8d1b8cb0-58fe-46d8-ac79-12d79214718b" alt="githubactions" width="150"/>
 
 
 ## AI:
